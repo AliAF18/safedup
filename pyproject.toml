@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safedup"
+version = "0.1.0"
+description = "Find duplicate files and move them to a reversible quarantine."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "AliAF"},
+]
+keywords = ["duplicate-files", "deduplication", "disk-space", "quarantine", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/AliAF18/safedup"
+Issues = "https://github.com/AliAF18/safedup/issues"
+
+[project.scripts]
+safedup = "safedup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["safedup*"]
